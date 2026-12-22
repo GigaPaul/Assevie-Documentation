@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sans titre.md",
+                "file": "Gameplay/Traits.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sans titre"
+              "title": "Traits"
             }
           }
         ]
@@ -174,7 +174,9 @@
   },
   "active": "e3e49b8015be13ae",
   "lastOpenFiles": [
-    "README.md",
-    "Sans titre.md"
+    "Sans titre.md",
+    "Gameplay/Traits.md",
+    "Gameplay",
+    "README.md"
   ]
 }
