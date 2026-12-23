@@ -9,6 +9,8 @@ Plutôt trouver des grandes familles (Charisme, Intelligence, etc.) qui définis
 # Catégories 
 ## Solidarité
 La communauté, l'amour de son voisin, le bon Samaritain, le foyer
+- **Sang** : Famille
+- Conscience de classe
 ## Frénésie
 Oser le changement, avancer, sacrifice
 ## Dialectique
